@@ -194,10 +194,6 @@ h1 em {
   gap: 0.4rem;
 }
 
-.hero-note::before {
-  content: '🎁';
-  font-size: 0.9rem;
-}
 
 .hero-right {
   background: var(--navy);
@@ -441,6 +437,51 @@ h2 em {
 #comunidad .section-lead {
   color: rgba(255, 255, 255, 0.55);
   max-width: 680px;
+}
+
+.community-links-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  padding-left: 0.25rem;
+}
+
+.community-links-list li {
+  display: flex;
+  align-items: center;
+}
+
+.community-links-list li::before {
+  content: '—';
+  color: rgba(200, 169, 110, 0.4);
+  margin-right: 0.6rem;
+  font-weight: 300;
+  flex-shrink: 0;
+}
+
+.community-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, opacity 0.2s;
+}
+
+.community-link:hover {
+  border-bottom-color: var(--accent);
+  opacity: 0.85;
+}
+
+.community-link svg {
+  opacity: 0.7;
+  flex-shrink: 0;
 }
 
 .community-grid {
@@ -745,6 +786,7 @@ footer .footer-logo span {
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
+
 
   .community-grid {
     grid-template-columns: 1fr;
